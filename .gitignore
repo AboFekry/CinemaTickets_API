@@ -1,0 +1,8 @@
+# Virtual Environment
+venv/
+env/
+.venv
+ENV/
+# Environment Variables
+.env
+.env.local
