@@ -13,7 +13,7 @@ class Movie(models.Model):
 
 class Guest(models.Model):
     name=models.CharField(max_length=15)
-    mobile = models.CharField(max_length=100)
+    mobile =models.CharField(max_length=100)
     
     
     
